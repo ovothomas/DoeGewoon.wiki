@@ -1,10 +1,10 @@
-# Welcome to the DoeGewoon wiki!
 
 # AppProposal
 Name: Thomas Stephens 10173072
 App: Your To Do List App
-Summary App:
-•	This is an app for people who don’t like to plan like me and consequently forget many things they have to do during the day.  The concept and functionality of this app is very simple and that is to help you organize your tasks aka your to do list for the day. You can add and delete elements of your to do list and when you complete a task on the list you can check it from your list.
+
+## Summary App:
+This is an app for people who don’t like to plan like me and consequently forget many things they have to do during the day.  The concept and functionality of this app is very simple and that is to help you organize your tasks aka your to do list for the day. You can add and delete elements of your to do list and when you complete a task on the list you can check it from your list.
 
 1.	What features will be exposed to the end user, what problem will be solved for the user
 Most people are forgetful including me. Most of the time I tell myself I don’t need a diary because I have a good memory. The problem is , sometimes I forget. This maybe because of school or stress or work, sometimes you forget the little things you planned to do that particular day. Most people use  their telephone for almost everything they do, but some features are very complicated that they try not to mess with that. This app will have a simple interface which will be very user friendly and not that complicated.
