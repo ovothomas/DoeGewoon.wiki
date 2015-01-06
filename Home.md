@@ -1,7 +1,7 @@
 
 # AppProposal
-Name: Thomas Stephens 10173072
-App: Your To Do List App
+* Name: Thomas Stephens 10173072
+* App: Your To Do List App
 
 ## Summary App:
 This is an app for people who don’t like to plan like me and consequently forget many things they have to do during the day.  The concept and functionality of this app is very simple and that is to help you organize your tasks aka your to do list for the day. You can add and delete elements of your to do list and when you complete a task on the list you can check it from your list.
