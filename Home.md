@@ -1,6 +1,6 @@
-Welcome to the DoeGewoon wiki!
+# Welcome to the DoeGewoon wiki!
 
-AppProposal
+# AppProposal
 Name: Thomas Stephens 10173072
 App: Your To Do List App
 Summary App:
