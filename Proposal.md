@@ -23,5 +23,10 @@ I downloaded some apps from the appstore for inspiration and some apps were very
 
 ### Images of sketches
 * ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4679.JPG)
-
-
+* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4680.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4681.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4682.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4683.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4684.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4685.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4686.JPG)
