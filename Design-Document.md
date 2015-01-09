@@ -21,7 +21,9 @@ The user will have the option to the delete the task and on completion add the t
 In the TaskActivity the user will be able to add details to the task through a text box. It is in this view that the user will be a able to tick the checkbox if the task is completed. There will also be a button where the user can set the time and date of when the activity was added and configure this when the user completes the task. The date and time will be configured through an AlertDialog.
 Instead of user the back button on your mobile device, I will try and enabling ancestral navigation with the android icon on the action bar. With the use of ViewPager the user will be able to navigate through the list without going back to the TaskListActivity.
 
-CompletedTaskActivity:
+# CompletedTaskActivity:
+
+![](https://github.com/ovothomas/DoeGewoon/blob/master/CompletedTaskListActivity.png)
 
 This Activity will contain the completed task list. Based on the dates we can draw a graph and compare how many tasks were completed on each date. In this activity  statistics will be shown on the user progression of his/her tasks. In this view, with the click on the options menu the user will have the option to clear his/her history, to see a graphical representation of the completed tasks which will allow the user to compare his results in weeks, month and year.
 
