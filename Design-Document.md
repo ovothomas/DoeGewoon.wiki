@@ -1,4 +1,4 @@
- ### Design Document DoeGewoon
+ ## Design Document DoeGewoon
  This is my design document for the project Minor Programmeren.
 
 * Name: Thomas Stephens
