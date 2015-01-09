@@ -13,11 +13,17 @@ This is an app for people who don’t like to plan like me and consequently forg
 * Completed TaskListActivity
 
 # TaskListActivity:
+
+![](https://github.com/ovothomas/DoeGewoon/blob/master/TaskListActivity.png)
+
 This will be the screen when the user first launches the app. Here the user will be able to add his/her task to the list through an add button on the actionbar. At the left of the task will be a check-box in which the user can tick if the user has completed the task. There will be an OnclickListener on the task in which will allow the user to click on the task. This will open another activity where the user can add future details to the task.
 The layout for TaskListActivity will be a RelativeLayout. There will be two textview and a checkbox in this layout. The textviews will display the date, time and title of the particular task inputted. The checkbox so the user can see if the task is completed. The user will also be able to add the completed task to an arraylist which will contain completed task in another activity. This way if the user wants to retrieve the completed task and perform it again he can do that from that activity.
 The user will have the option to the delete the task and on completion add the task to the TaskCompletedActivity.
 
 # TaskActivity with Fragment:
+
+![](https://github.com/ovothomas/DoeGewoon/blob/master/Naamloos.png)
+
 In the TaskActivity the user will be able to add details to the task through a text box. It is in this view that the user will be a able to tick the checkbox if the task is completed. There will also be a button where the user can set the time and date of when the activity was added and configure this when the user completes the task. The date and time will be configured through an AlertDialog.
 Instead of user the back button on your mobile device, I will try and enabling ancestral navigation with the android icon on the action bar. With the use of ViewPager the user will be able to navigate through the list without going back to the TaskListActivity.
 
