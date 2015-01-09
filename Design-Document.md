@@ -14,7 +14,7 @@ This is an app for people who don’t like to plan like me and consequently forg
 
 # TaskListActivity:
 This will be the screen when the user first launches the app. Here the user will be able to add his/her task to the list through an add button on the actionbar. At the left of the task will be a check-box in which the user can tick if the user has completed the task. There will be an OnclickListener on the task in which will allow the user to click on the task. This will open another activity where the user can add future details to the task.
-The layout for TaskListActivity will be a RelativeLayout. There will be two textview and a checkbox in this layout. The textviews will display the date and time of the particular task inputted. The checkbox so the user can see if the task is completed. The user will also be able to add the completed task to an arraylist which will contain completed task in another activity. This way if the user wants to retrieve the completed task and perform it again he can do that from that activity.
+The layout for TaskListActivity will be a RelativeLayout. There will be two textview and a checkbox in this layout. The textviews will display the date, time and title of the particular task inputted. The checkbox so the user can see if the task is completed. The user will also be able to add the completed task to an arraylist which will contain completed task in another activity. This way if the user wants to retrieve the completed task and perform it again he can do that from that activity.
 The user will have the option to the delete the task and on completion add the task to the TaskCompletedActivity.
 
 # TaskActivity with Fragment:
