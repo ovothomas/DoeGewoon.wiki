@@ -1,17 +1,20 @@
 # Peer review door John Wesselingh
 ### Documentation
-- Names
-- Headers
-- Comments
+- Names 2
+- Headers: 1
+- Comments 3
 
 ### Presentation
-- Layout
-- Formatting
+- Layout 1
+- Formatting 3
 
 ### Algorithms
-- Flow
-- Expressions
+- Flow 3
+- Expressions 3
 
 ### Structure
-- Decomposition
-- Modularization
+- Decomposition 3
+- Modularization 2
+
+* Oberservatie
+Dat er een beetje uitgelegd moest worden aan de van voorbeelden om sommige code te begrijpen, maar voor de rest begreep hij wat de code deed.
