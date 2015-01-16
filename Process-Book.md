@@ -4,4 +4,13 @@
 
 ### Date: 13-01-2015
 * Finish Viewpager
-* creat a DatePickerDialog and TimePickerDialog to change time and date
+* create a DatePickerDialog and TimePickerDialog to change time and date
+
+### Date 14-01-2015
+* Finished creating DatePickerDialog and TimePickerDialog
+* Implement Action Bar to navigate through the app and also being able to add a task to the list
+
+### Date 15-01-2015
+*  Finished what I sought to do the previous day
+* Researching the best way to save data? API parser or SQL
+
