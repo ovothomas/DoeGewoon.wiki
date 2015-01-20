@@ -14,3 +14,9 @@
 *  Finished what I sought to do the previous day
 * Researching the best way to save data? API parser or SQL
 
+### Weekend 18-19
+* Spent the whole weekend watch tutorials on SQL Database. Pretty much got a hang of it
+
+###20-01-2015
+* Wrote mydatabaseHelper and DAO
+
