@@ -1,19 +1,20 @@
 Documentation
+names - 3
+headers - 1
+comments - 2
 
-Names 2
-Headers: 1
-Comments 3
 Presentation
+layout - 3
+formatting - 3
 
-Layout 1
-Formatting 3
 Algorithms
+flow - 3
+expressions - 3
 
-Flow 3
-Expressions 3
 Structure
+decomposition - 3
+modularization - 3
 
-Decomposition 3
-Modularization 2
-
-# Comment
+Headers missen, comments zijn goed maar af en toe overbodig. 
+TODO comments staan er nog in.
+Inconsistentie in indentatie en spaties.
