@@ -40,4 +40,8 @@ To save the data of tasks completed  and manipulate it to make a presentation wi
 *TaskDateCompleted	
 *TaskTimeCompleted	
 *TaskDescription
+
+# MVP
+For my MVP I want to be able to add and delete tasks. When the tasks are completed I want to use the data of the completed tasks to display statistics of how many task the user completed in a particular day.
+For extras I want to show the stats in a graph
 				
