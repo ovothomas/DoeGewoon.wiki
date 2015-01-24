@@ -20,3 +20,7 @@
 ###20-01-2015
 * Wrote mydatabaseHelper and DAO
 
+### 21 to 24-01-2015
+* Finish creating my database. Stores everything except the checkbox which i am still having trouble it. When 
+that is completed I can use the database for statistics sake. 
+
