@@ -24,3 +24,6 @@
 * Finish creating my database. Stores everything except the checkbox which i am still having trouble it. When 
 that is completed I can use the database for statistics sake. 
 
+### 25-01-2105
+* added a feature which allows the user to be able to send a task by his/her ownn choice
+* Try reading the Tasks that are completed from the database to show statistics
