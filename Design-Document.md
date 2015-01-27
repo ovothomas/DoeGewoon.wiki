@@ -1,7 +1,7 @@
  ## Design Document DoeGewoon
  This is my design document for the project Minor Programmeren.
 
-* Name: Thomas Stephens
+* Name: Thomas Stephens 10173072
 * App: Doe Gewoon
 
 # App Summary: 
@@ -11,14 +11,17 @@ This is an app for people who don’t like to plan like me and consequently forg
 * TaskListActivity
 * TaskActivity with TaskFragment
 * Completed TaskListActivity
+* StatsListActivity
+* ViewPagerActivity
+* TaskListAdapter
+* TaskCompletedListAdapter
+* TaskStatsListAdapter
 
 # TaskListActivity:
 
 ![](https://github.com/ovothomas/DoeGewoon/blob/master/TaskListActivity.png)
 
-This will be the screen when the user first launches the app. Here the user will be able to add his/her task to the list through an add button on the actionbar. At the left of the task will be a check-box in which the user can tick if the user has completed the task. There will be an OnclickListener on the task in which will allow the user to click on the task. This will open another activity where the user can add future details to the task.
-The layout for TaskListActivity will be a RelativeLayout. There will be two textview and a checkbox in this layout. The textviews will display the date, time and title of the particular task inputted. The checkbox so the user can see if the task is completed. The user will also be able to add the completed task to an arraylist which will contain completed task in another activity. This way if the user wants to retrieve the completed task and perform it again he can do that from that activity.
-The user will have the option to the delete the task and on completion add the task to the TaskCompletedActivity.
+This will be the screen when the user first launches the app. Here the user will be able to add his/her task to the list through an add button on the actionbar. At the left of the task will be a check-box in which the user can tick if the user has completed the task. There will be an OnclickListener on the task in which will allow the user to click on the task. This will open another activity where the user can add future details to the task. The layout for TaskListActivity will be a RelativeLayout. There will be two textview and a checkbox in this layout. The textviews will display the date, time and title of the particular task inputted. When the user checks the checkbox the task is removed from the list and updated in the Sqlite database. Only uncompleted tasks will be shown in this Activity. On the action bar the user will have the option to add a task, go the TaskCompletedListActivity to view his completed tasks or see the his statistics in the StatisticsActivity. The user will also have the option to delete his task in this Activity with a long click on the particular task.
 
 # TaskActivity with Fragment:
 
@@ -31,16 +34,16 @@ Instead of user the back button on your mobile device, I will try and enabling a
 
 ![](https://github.com/ovothomas/DoeGewoon/blob/master/CompletedTaskListActivity.png)
 
-This Activity will contain the completed task list. Based on the dates we can draw a graph and compare how many tasks were completed on each date. In this activity  statistics will be shown on the user progression of his/her tasks. In this view, with the click on the options menu the user will have the option to clear his/her history, to see a graphical representation of the completed tasks which will allow the user to compare his results in weeks, month and year.
+This Activity will contain the completed task list. I create this activity so the user can see which task he/her has completed and also make the TaskListActivity uncluttered. Here you will be able to delete the task or set the task back in the TaskListActivity by unchecking the checkbox. 
 
 #Database SQL:
-To save the data of tasks completed  and manipulate it to make a presentation with graphs for example I will be using SQL. These information will be saved in a table so I can manipulate the data for statistical presentation.
+To save the data of tasks completed  and manipulate it to make a presentation with graphs for example I will be using SQL. These information will be saved in a table so I can manipulate the data for statistical presentation. 
 *TaskId	
 *TaskTitle	
-*TaskDateCompleted	
-*TaskTimeCompleted	
+*TaskDateCompleted		
 *TaskDescription
+*TaskCompleted
 
 # MVP
-For my MVP I want to be able to add and delete tasks. When the tasks are completed I want to use the data of the completed tasks to display statistics of how many task the user completed in a particular day. Also the user can send the task by email of sms at her own choosing. For extras I want to show the stats in a graph
+For my MVP I want to be able to add and delete tasks. When the tasks are completed I want to use the data of the completed tasks to display statistics of how many task the user completed in a particular day. Also the user can send the task by email of sms at her own choosing. For extras I want to show the stats in a graph.
 				
