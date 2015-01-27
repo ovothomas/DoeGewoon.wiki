@@ -32,3 +32,4 @@ that is completed I can use the database for statistics sake.
 * Worked on how to get specific information from a column is sqlite. This allowed me to get via the dates how many of my task were completed
 * Created a new activity to show statistics on how many task were completed on a particular day
 * fix some minor bugs and constraints. Will try to present the stats in a graph
+* Refactor my code
