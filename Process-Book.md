@@ -27,3 +27,8 @@ that is completed I can use the database for statistics sake.
 ### 25-01-2105
 * added a feature which allows the user to be able to send a task by his/her ownn choice
 * Try reading the Tasks that are completed from the database to show statistics
+
+### 27-01-2015
+* Worked on how to get specific information from a column is sqlite. This allowed me to get via the dates how many of my task were completed
+* Created a new activity to show statistics on how many task were completed on a particular day
+* fix some minor bugs and constraints. Will try to present the stats in a graph
