@@ -38,3 +38,4 @@ that is completed I can use the database for statistics sake.
 
 ### 28-01-2015
 * Continued to refactor my code today. Worked on the user interface of my app. Hope to definitely finish my app tomorrow
+* The date button will not be used anymoreso it has been discarded
