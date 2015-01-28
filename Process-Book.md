@@ -1,3 +1,5 @@
+# Logbook of my recent activities
+
 ### Date: 12-01-2015
 * Created Custom Adapter to Populate my listview.
 * Started creating a Viewpager 
@@ -33,3 +35,6 @@ that is completed I can use the database for statistics sake.
 * Created a new activity to show statistics on how many task were completed on a particular day
 * fix some minor bugs and constraints. Will try to present the stats in a graph
 * Refactor my code
+
+### 28-01-2015
+*Continued to refactor my code today. Worked on the user interface of my app. Hope to definitely finish my app tomorrow
