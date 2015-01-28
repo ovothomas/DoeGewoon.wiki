@@ -32,9 +32,12 @@ Instead of user the back button on your mobile device, I will try and enabling a
 
 # CompletedTaskActivity:
 
-![](https://github.com/ovothomas/DoeGewoon/blob/master/CompletedTaskListActivity.png)
+![](https://github.com/ovothomas/DoeGewoon/blob/master/doc/CompletedTaskListActivity.png)
 
-This Activity will contain the completed task list. I create this activity so the user can see which task he/her has completed and also make the TaskListActivity uncluttered. Here you will be able to delete the task or set the task back in the TaskListActivity by unchecking the checkbox. 
+This Activity will contain the completed task list. I create this activity so the user can see which task he/her has completed and also make the TaskListActivity uncluttered. Here you will be able to delete the task or set the task back in the TaskListActivity by unchecking the checkbox.
+
+ # StatsListActivity
+In this activity the user will be able to see how many task he/she has completed grouped by the date.
 
 #Database SQL:
 To save the data of tasks completed  and manipulate it to make a presentation with graphs for example I will be using SQL. These information will be saved in a table so I can manipulate the data for statistical presentation. 
