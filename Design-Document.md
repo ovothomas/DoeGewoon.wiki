@@ -8,7 +8,8 @@
 This is an app for people who don’t like to plan like me and consequently forget many things they have to do during the day. The concept and functionality of this app is very simple and that is to help you organize your tasks aka your to do list for the day. You can add and delete elements of your to do list and when you complete a task on the list you can check it from your list.
 
 # Classes:
-* TaskListActivity
+* NewTaskFragment
+* TaskUncompletedListActivity
 * TaskActivity with TaskFragment
 * Completed TaskListActivity
 * StatsListActivity
@@ -16,6 +17,9 @@ This is an app for people who don’t like to plan like me and consequently forg
 * TaskListAdapter
 * TaskCompletedListAdapter
 * TaskStatsListAdapter
+
+# NewTaskFragment
+This is the fragment the user gets when he wants to create a new task. By clicking the add button the task is saved in the database and the user is sent back to the taskUncompletedActivity.
 
 # TaskUncompletedListActivity:
 
