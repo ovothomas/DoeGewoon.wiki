@@ -38,11 +38,11 @@ This Activity will contain the completed task list. I create this activity so th
 
 #Database SQL:
 To save the data of tasks completed  and manipulate it to make a presentation with graphs for example I will be using SQL. These information will be saved in a table so I can manipulate the data for statistical presentation. 
-*TaskId	
-*TaskTitle	
-*TaskDateCompleted		
-*TaskDescription
-*TaskCompleted
+* TaskId	
+* TaskTitle	
+* TaskDateCompleted		
+* TaskDescription
+* TaskCompleted
 
 # MVP
 For my MVP I want to be able to add and delete tasks. When the tasks are completed I want to use the data of the completed tasks to display statistics of how many task the user completed in a particular day. Also the user can send the task by email of sms at her own choosing. For extras I want to show the stats in a graph.
