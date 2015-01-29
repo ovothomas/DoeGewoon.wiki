@@ -41,4 +41,5 @@ that is completed I can use the database for statistics sake.
 * The date button will not be used anymoreso it has been discarded
 
 ### 29-01-2015
-* In verband met persoonlijke omstandigheden ben ik niet aan me extras toegekomen dus een grafische weergave van de gebruikers statistieken. Vind het wel jammer dat de maand nu al ten einde is. Vond dit vak heel er leukkkkkk. 
+* In verband met persoonlijke omstandigheden ben ik niet aan me extras toegekomen dus een grafische weergave van de gebruikers statistieken. Vind het wel jammer dat de maand nu al ten einde is. Vond dit vak heel er leukkkkkk.'
+* Code refactoring!!!!!!!! 
