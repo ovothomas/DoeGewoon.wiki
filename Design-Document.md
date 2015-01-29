@@ -10,7 +10,7 @@ This is an app for people who don’t like to plan like me and consequently forg
 # Classes:
 * NewTaskFragment
 * TaskUncompletedListActivity
-* TaskActivity with TaskFragment
+* TaskFragment
 * Completed TaskListActivity
 * StatsListActivity
 * ViewPagerActivity
@@ -19,7 +19,7 @@ This is an app for people who don’t like to plan like me and consequently forg
 * TaskStatsListAdapter
 
 # NewTaskFragment
-This is the fragment the user gets when he wants to create a new task. By clicking the add button the task is saved in the database and the user is sent back to the taskUncompletedActivity.
+This is the fragment the user gets when he wants to create a new task. By clicking the add button the task is saved in the database and the user is sent back to the taskUncompletedActivity. Activity is the same as TaskFragment
 
 # TaskUncompletedListActivity:
 
@@ -27,11 +27,11 @@ This is the fragment the user gets when he wants to create a new task. By clicki
 
 This will be the screen when the user first launches the app. Here the user will be able to add his/her task to the list through an add button on the actionbar. At the left of the task will be a check-box in which the user can tick if the user has completed the task. There will be an OnclickListener on the task in which will allow the user to click on the task. This will open another activity where the user can add future details to the task. The layout for TaskListActivity will be a RelativeLayout. There will be two textview and a checkbox in this layout. The textviews will display the date, time and title of the particular task inputted. When the user checks the checkbox the task is removed from the list and updated in the Sqlite database. Only uncompleted tasks will be shown in this Activity. On the action bar the user will have the option to add a task, go the TaskCompletedListActivity to view his completed tasks or see the his statistics in the StatisticsActivity. The user will also have the option to delete his task in this Activity with a long click on the particular task.
 
-# TaskActivity with Fragment:
+# TaskFragment:
 
 ![](https://github.com/ovothomas/DoeGewoon/blob/master/doc/Naamloos.png)
 
-In the TaskActivity the user will be able to add details to the task through a text box. It is in this view that the user will be a able to tick the checkbox if the task is completed. There will also be a button where the user can set the date of when the activity was added and configure this when the user completes the task. The date and time will be configured through an AlertDialog.
+In the TaskFragment the user will be able to add details to the task through a text box. It is in this view that the user will be a able to tick the checkbox if the task is completed. There will also be a button where the user can set the date of when the activity was added and configure this when the user completes the task. The date and time will be configured through an AlertDialog.
 Instead of user the back button on your mobile device, I will try and enabling ancestral navigation with the android icon on the action bar. With the use of ViewPager the user will be able to navigate through the list without going back to the TaskListActivity.
 
 # CompletedTaskActivity:
