@@ -32,7 +32,7 @@ This will be the screen when the user first launches the app. Here the user will
 ![](https://github.com/ovothomas/DoeGewoon/blob/master/doc/TaskDetailsActivity.png)
 
 In the TaskFragment the user will be able to add details to the task through a text box. It is in this view that the user will be a able to tick the checkbox if the task is completed. There will also be a button where the user can set the date of when the activity was added and configure this when the user completes the task. The date and time will be configured through an AlertDialog.
-Instead of user the back button on your mobile device, I will try and enabling ancestral navigation with the android icon on the action bar. With the use of ViewPager the user will be able to navigate through the list without going back to the TaskListActivity.
+Instead of user the back button on your mobile device, I will try and enabling ancestral navigation with the android icon on the action bar. With the use of ViewPager the user will be able to navigate through the list without going back to the TaskListActivity. The user can send his tasks by email or sms
 
 # CompletedTaskActivity:
 
