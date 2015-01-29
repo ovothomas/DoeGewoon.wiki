@@ -42,7 +42,7 @@ This Activity will contain the completed task list. I create this activity so th
 
  # StatsListActivity
 In this activity the user will be able to see how many task he/she has completed grouped by the date. With the back button the user can go back to the UncompletedListActivity.
-![](https://github.com/ovothomas/DoeGewoon/blob/master/doc/TaskStatsPage.png)
+![](https://github.com/ovothomas/DoeGewoon/blob/master/doc/TasksStatsPage.png)
 
 #Database SQL:
 To save the data of tasks completed  and manipulate it to make a presentation with graphs for example I will be using SQL. These information will be saved in a table so I can manipulate the data for statistical presentation. 
