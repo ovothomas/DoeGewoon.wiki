@@ -22,11 +22,11 @@ Potential problems that may arise is the sweeping of  views from left to right. 
 I downloaded some apps from the appstore for inspiration and some apps were very useful. These were apps that helped me visualize the overall look for the app I want to design. Taksu is a simple todo list app which a very user friendly and easy user interface. It is however not that complex enough because it is just adding and deleting task from a list. Any.Do is a more complex app which gives you four options (Vandaag, Morgen, Komende, Ooit)  in which you can add your tasks to. You can do this with text or voice memo. You can also delete a given task by shaking your mobile phone.
 
 ### Images of sketches
-* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4679.JPG)
-* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4680.JPG)
-* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4681.JPG)
-* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4682.JPG)
-* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4683.JPG)
-* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4684.JPG)
-* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4685.JPG)
-* ![](https://github.com/ovothomas/DoeGewoon/blob/master/IMG_4686.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/doc/master/IMG_4679.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/doc/master/IMG_4680.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/doc/master/IMG_4681.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/doc/master/IMG_4682.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/doc/master/IMG_4683.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/doc/master/IMG_4684.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/doc/master/IMG_4685.JPG)
+* ![](https://github.com/ovothomas/DoeGewoon/blob/doc/master/IMG_4686.JPG)
